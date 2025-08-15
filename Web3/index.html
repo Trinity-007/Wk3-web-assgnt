@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CSS Basics & Box Model</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">CSS Fundamentals</h1>
+      <nav aria-label="Primary">
+        <ul class="nav">
+          <li><a href="#typography">Typography</a></li>
+          <li><a href="#cards">Cards</a></li>
+          <li><a href="#box-model">Box Model</a></li>
+          <li><a href="#cta">Buttons</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <h2>Style with Purpose</h2>
+        <p>External CSS, clean selectors, and a clear grasp of the Box Model for spacing & layout and design.</p>
+        <a class="btn" href="#box-model">See Box Model</a>
+      </div>
+    </section>
+
+    <!-- Typography -->
+    <section id="typography" class="section">
+      <div class="container">
+        <h3>Typography & Basic Styling</h3>
+        <p>
+          This page demonstrates how color, font-size, line-height, margins, and padding
+          affect readability and layout. We’re using semantic HTML elements and an external
+          stylesheet to keep things organized.
+        </p>
+        <p class="muted">
+          Tip: Keep your CSS modular and name classes based on purpose, not appearance.
+        </p>
+      </div>
+    </section>
+
+    <!-- Cards / layout demo -->
+    <section id="cards" class="section">
+      <div class="container">
+        <h3>Card Layout (Spacing & Borders)</h3>
+        <div class="grid">
+          <article class="card">
+            <h4>Card One</h4>
+            <p>Uses padding for inner breathing room, border for definition, and margin to space from neighbors.</p>
+            <a href="#" class="btn btn-ghost">Learn more</a>
+          </article>
+          <article class="card">
+            <h4>Card Two</h4>
+            <p>Consistent spacing keeps the layout balanced and readable at multiple screen sizes.</p>
+            <a href="#" class="btn btn-ghost">Learn more</a>
+          </article>
+          <article class="card">
+            <h4>Card Three</h4>
+            <p>Cards sit in a responsive grid with gaps (not hardcoded widths) so they flow nicely.</p>
+            <a href="#" class="btn btn-ghost">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Box Model Playground -->
+    <section id="box-model" class="section">
+      <div class="container">
+        <h3>Box Model Playground</h3>
+        <p>The box model = <strong>content</strong> → <strong>padding</strong> → <strong>border</strong> → <strong>margin</strong>.</p>
+
+        <div class="box-examples">
+          <!-- Example A: small padding, small margin -->
+          <div class="box">
+            <div class="label">Example A</div>
+            <div class="box-inner small-pad small-margin">
+              Content
+            </div>
+            <ul class="legend">
+              <li><span class="swatch pad"></span> padding: 8px</li>
+              <li><span class="swatch border"></span> border: 2px</li>
+              <li><span class="swatch margin"></span> margin: 8px</li>
+            </ul>
+          </div>
+
+          <!-- Example B: larger padding, medium margin -->
+          <div class="box">
+            <div class="label">Example B</div>
+            <div class="box-inner medium-pad medium-margin">
+              Content
+            </div>
+            <ul class="legend">
+              <li><span class="swatch pad"></span> padding: 20px</li>
+              <li><span class="swatch border"></span> border: 2px</li>
+              <li><span class="swatch margin"></span> margin: 16px</li>
+            </ul>
+          </div>
+
+          <!-- Example C: asymmetric padding & margin -->
+          <div class="box">
+            <div class="label">Example C</div>
+            <div class="box-inner asym-pad asym-margin">
+              Content
+            </div>
+            <ul class="legend">
+              <li><span class="swatch pad"></span> padding: 8px 24px 16px 12px</li>
+              <li><span class="swatch border"></span> border: 2px</li>
+              <li><span class="swatch margin"></span> margin: 24px 8px</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Buttons -->
+    <section id="cta" class="section">
+      <div class="container">
+        <h3>Buttons (States & Transitions)</h3>
+        <div class="btn-row">
+          <button class="btn">Primary</button>
+          <button class="btn btn-ghost">Ghost</button>
+          <button class="btn btn-outline">Outline</button>
+        </div>
+        <p class="muted">Hover, focus, and active states are styled to show interactive feedback.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; 2025 CSS Fundamentals — External stylesheet, selectors, and Box Model demo.</small>
+    </div>
+  </footer>
+</body>
+</html>
